@@ -1,5 +1,7 @@
 # Did lightning kill my UDM Pro?
 
+**Trying to diagnose the same boot failure?** Start with the [UDM Pro boot recovery field guide](REPAIR.md). It separates the matching symptoms from other storage faults and walks through the checks before a temporary repair, persistent change, and cold-boot verification.
+
 **The first time I fixed my UDM Pro, all I had to do was move an Ethernet cable over one port.**
 
 It was August 12, 2022. Thunderstorms were rolling through, and we lost our internet connection. Port 9, the copper WAN port on my UniFi Dream Machine Pro, had gone quiet.

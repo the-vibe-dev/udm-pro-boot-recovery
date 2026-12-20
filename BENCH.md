@@ -1,6 +1,6 @@
 # Bench notebook | UDM Pro 113-00723-08
 
-[Case study](README.md) · [Boot dependency diagram](figures/boot-dependencies.svg) · [Reference links](SOURCES.md)
+[Case study](README.md) · [Repair field guide](REPAIR.md) · [Boot dependency diagram](figures/boot-dependencies.svg) · [Reference links](SOURCES.md)
 
 ## If your screen reports the same symptom
 
