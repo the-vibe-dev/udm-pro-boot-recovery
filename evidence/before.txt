@@ -1,0 +1,5 @@
+USB0:   XHCI host controller not found
+** Bad device usb 0 **
+Recovery boot failed! Trying TFTP network boot...
+I2C Preload Disabled!
+EEPROM Revision ID = 00

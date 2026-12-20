@@ -1,0 +1,16 @@
+*.log
+*.bin
+*.img
+*.unf
+*.tgz
+*.tar
+*.zip
+*.pcap*
+*.sr
+*.key
+*.pem
+.env*
+passwd*
+__pycache__/
+private/
+*.pyc

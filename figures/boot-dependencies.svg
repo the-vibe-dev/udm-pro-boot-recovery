@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-labelledby="title desc">
+<title id="title">Why the backup WAN did not get the UDM Pro through boot</title>
+<desc id="desc">Before recovery, a missing USB host prevented the bootloader from reading internal storage. After board initialization was restored, the original system loaded and port 8 worked as WAN. Port 9 stayed down.</desc>
+<rect width="1000" height="480" rx="24" fill="#101b29"/>
+<g fill="#f5f7fa" font-family="system-ui, sans-serif">
+<text x="45" y="61" font-size="34" font-weight="bold">Why moving the cable wasn’t enough</text>
+<text x="45" y="96" font-size="19" fill="#adc3d6">UDM Pro repair, one unit · conceptual dependency diagram</text>
+<text x="45" y="158" font-size="20" font-weight="bold" fill="#ffb366">FAILED START</text>
+<text x="45" y="309" font-size="20" font-weight="bold" fill="#9debcf">RECOVERED START</text>
+<g fill="#242f40" stroke="#566982" stroke-width="1.5">
+<rect x="45" y="177" width="270" height="86" rx="12"/>
+<rect x="365" y="177" width="270" height="86" rx="12"/>
+<rect x="685" y="177" width="270" height="86" rx="12"/>
+<rect x="45" y="328" width="270" height="86" rx="12"/>
+<rect x="365" y="328" width="270" height="86" rx="12"/>
+<rect x="685" y="328" width="270" height="86" rx="12"/>
+</g>
+<g font-size="20" font-weight="bold">
+<text x="62" y="212">USB host missing</text><text x="382" y="212">Storage unreachable</text><text x="702" y="212">UniFi OS never loads</text>
+<text x="62" y="363">Controllers initialized</text><text x="382" y="363">Internal disk read</text><text x="702" y="363">UniFi OS loads</text>
+</g>
+<g font-size="16" fill="#d1deea">
+<text x="62" y="239">Bootloader reports xHCI error</text><text x="382" y="239">The bootloader stalls</text><text x="702" y="239">Port 8 setting not reached</text>
+<text x="62" y="390">USB host is available</text><text x="382" y="390">Vendor boot path retained</text><text x="702" y="390">Port 8 works; port 9 still down</text>
+</g>
+</g>
+<path d="M320 220h34m-8-7 8 7-8 7m294-7h34m-8-7 8 7-8 7M320 371h34m-8-7 8 7-8 7m294-7h34m-8-7 8 7-8 7" fill="none" stroke="#d8e8f8" stroke-width="2.5"/>
+</svg>
